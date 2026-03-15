@@ -1,0 +1,7 @@
+config { name: "wi_counties", type: "table" }
+
+SELECT
+  county_name,
+  county_geom
+FROM `bigquery-public-data.geo_us_boundaries.counties`
+WHERE state_fips_code = "55"

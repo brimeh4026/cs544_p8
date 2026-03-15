@@ -1,0 +1,7 @@
+config { name: "schools", type: "operations", hasOutput: true }
+
+LOAD DATA OVERWRITE `gen-lang-client-0503773545.p8.schools`
+FROM FILES (
+  format = 'PARQUET',
+  uris = ['gs://bmehra_bucket/wi-schools-raw.parquet']
+)
